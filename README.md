@@ -47,12 +47,13 @@ I'm a software engineer passionate about the space where **hardware meets softwa
 ![STM32](https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white)
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
-![FreeRTOS](https://img.shields.io/badge/FreeRTOS-2E8B57?style=flat-square&logoColor=white)
+
 
 **Robotics & Frameworks**
 
 ![ROS 2](https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white)
 ![Micro-ROS](https://img.shields.io/badge/Micro--ROS-22314E?style=flat-square&logo=ros&logoColor=white)
+![FreeRTOS](https://img.shields.io/badge/FreeRTOS-2E8B57?style=flat-square&logoColor=white)
 ![Qt](https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white)
 ![Google Test](https://img.shields.io/badge/GoogleTest-4285F4?style=flat-square&logo=google&logoColor=white)
 
